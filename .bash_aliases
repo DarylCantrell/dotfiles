@@ -151,6 +151,7 @@ if [ -f /workspaces/github/README.md ]; then
     /workspaces/github/script/server -d $* || true
     title
   }
+  alias serverui='VITE=1 server'
 
   newbranch() {
     if [ -z "$@" ]; then
