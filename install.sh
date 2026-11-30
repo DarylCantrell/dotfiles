@@ -102,8 +102,9 @@ EOF
   pip install azure-cli
 
   # credential.helper config in github dev container doesn't work with dotFiles repo
-  test -f ~/dotfiles/.git/config &&
-    git config -f ~/dotfiles/.git/config 'credential.helper' ''
+  # Update: this used to fix things; now it seems to break things
+  # test -f ~/dotfiles/.git/config &&
+  #   git config -f ~/dotfiles/.git/config 'credential.helper' ''
 
   # git config -f /workspaces/authzd/.git/config 'credential.helper' ''
 fi
