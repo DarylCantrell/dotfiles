@@ -1,6 +1,7 @@
 ---
 name: ship-post
 description: Write a post announcing a new feature being enabled. Use when a user wants to write a ship post for an epic, a set of tasks, or some ad-hoc change.
+disable-model-invocation: true
 ---
 
 ## What's a ship post?
