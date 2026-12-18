@@ -80,6 +80,7 @@ alias azlogin='yes "" | az login --use-device-code --output none && az account s
 alias azreset='az logout; azlogin'
 
 alias ghlogin='gh auth login'
+# gh auth refresh -h github.com -s codespace   <-- once used this to "add" codespace permission to existing login"
 alias ghreset='unset GITHUB_TOKEN; rm -f ~/.config/gh/hosts.yml; ghlogin'
 
 title() {
